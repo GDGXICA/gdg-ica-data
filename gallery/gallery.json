@@ -70,5 +70,37 @@
     "title": "Workshop",
     "description": "Aprende nuevas tecnologías en nuestros workshops interactivos.",
     "tag": "Workshop"
+  },
+  {
+    "id": "10",
+    "image_url": "https://gdgxica.github.io/gallery/az900-2026-01.webp",
+    "alt": "Asistentes reunidos durante el grupo de estudio de Azure Fundamentals",
+    "title": "Grupo de estudio AZ-900",
+    "description": "Asistentes reunidos durante el grupo de estudio de Azure Fundamentals.",
+    "tag": "Study Jam"
+  },
+  {
+    "id": "11",
+    "image_url": "https://gdgxica.github.io/gallery/az900-2026-02.webp",
+    "alt": "Práctica de preguntas tipo examen de la certificación AZ-900",
+    "title": "Práctica tipo examen",
+    "description": "Práctica de preguntas tipo examen de la certificación AZ-900.",
+    "tag": "Study Jam"
+  },
+  {
+    "id": "12",
+    "image_url": "https://gdgxica.github.io/gallery/az900-2026-03.webp",
+    "alt": "Foto grupal con los polos sorteados en el grupo de estudio AZ-900",
+    "title": "Comunidad AZ-900",
+    "description": "Foto grupal con los polos sorteados en el grupo de estudio AZ-900.",
+    "tag": "Study Jam"
+  },
+  {
+    "id": "13",
+    "image_url": "https://gdgxica.github.io/gallery/az900-2026-04.webp",
+    "alt": "Los participantes del grupo de estudio AZ-900 al cierre del año",
+    "title": "Cierre del grupo de estudio",
+    "description": "Los participantes del grupo de estudio AZ-900 al cierre del año.",
+    "tag": "Study Jam"
   }
 ]

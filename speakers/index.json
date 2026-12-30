@@ -656,5 +656,16 @@
       "linkedin": "https://www.linkedin.com/in/marimoran/"
     },
     "talk_ids": []
+  },
+  {
+    "id": "harold-ormeno",
+    "name": "Harold Ormeño",
+    "bio": "",
+    "photo_url": "",
+    "company": "",
+    "role": "",
+    "topics": [],
+    "social_links": {},
+    "talk_ids": []
   }
 ]
