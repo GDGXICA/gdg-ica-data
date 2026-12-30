@@ -375,5 +375,54 @@
     "registration_url": "https://gdg.community.dev/events/details/google-gdg-ica-presents-devfest-ica-2026/",
     "materials": {},
     "agenda": []
+  },
+  {
+    "id": "study-group-az-900-2026",
+    "title": "Grupo de estudio AZ-900: Microsoft Azure Fundamentals",
+    "description": "Study Group presencial y gratuito de Microsoft Azure Fundamentals (AZ-900), de nivel inicial, para quienes quieren obtener su primera certificación en la nube. Vimos los fundamentos de Azure desde cero, práctica con preguntas tipo examen y el roadmap para certificarse, con sorteo de vouchers del 100% para el examen de certificación, polos y una mochila oficial. Al cierre hubo un compartir navideño para conversar, conectar y cerrar el año en comunidad. Organizado por Microsoft Learn Student Ambassadors y GDG Ica.",
+    "short_description": "Prepárate para tu primera certificación en la nube con Microsoft Azure",
+    "date": "2026-12-18T19:00:00",
+    "end_time": "09:00 PM",
+    "venue": "devHouse - Coworking & Café",
+    "venue_address": "664 Avenida Nicolas de Rivera el Viejo, Ica, 11001",
+    "venue_map_url": "https://www.google.com/maps/search/?api=1&query=devHouse%20-%20Coworking%20%26%20Caf%C3%A9%20664%20Avenida%20Nicolas%20de%20Rivera%20el%20Viejo%20Ica",
+    "venue_map_embed": "",
+    "image_url": "https://gdgxica.github.io/events/study-group-az-900-2026.webp",
+    "topics": [
+      "Azure",
+      "Cloud",
+      "AZ-900",
+      "Career Development",
+      "Get Certified"
+    ],
+    "technologies": [
+      "Azure",
+      "Cloud"
+    ],
+    "speaker_ids": [
+      "harold-ormeno"
+    ],
+    "speaker_names": [
+      "Harold Ormeño"
+    ],
+    "registration_url": "https://gdg.community.dev/events/details/google-gdg-ica-presents-study-group-az-900-microsoft-azure-fundamentals/",
+    "whatsapp_group_link": "",
+    "is_virtual": false,
+    "is_highlight": false,
+    "participants": 0,
+    "max_participants": 0,
+    "category": "studyjam",
+    "status": "completed",
+    "requirements": [],
+    "includes": [
+      "Certificado de participación",
+      "Sorteo de vouchers de certificación, polos y mochila",
+      "Compartir navideño"
+    ],
+    "materials": {},
+    "sponsors": [],
+    "agenda": [],
+    "tracks": [],
+    "track_sessions": {}
   }
 ]
